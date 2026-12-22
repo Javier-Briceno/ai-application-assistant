@@ -20,12 +20,16 @@ flowchart LR
 
 ## Example
 
-Invented to show the shape of a result. It is not the output of a real run.
+The model estimates skill matches and classifies gaps. JavaScript computes
+five dimension scores, adds them up and applies weights and minimum scores
+to decide whether the posting gets `fail`, `caution` or `pass`.
 
-> Posting: "Working student, Python backend, 20 h per week, on site in Cologne."
->
-> Score 71, `pass`. Strong: Python, SQL. Gap: no production experience with Docker.
-> Returned: score report, rewritten CV, line diff to the original CV, cover letter.
+These fields come from running both scoring nodes in Node.js with
+[fictional model output and role settings](test/example.json).
+
+```json
+{"score":68,"score_weighted":0.67,"threshold":"pass"}
+```
 
 ## User interface
 
@@ -52,8 +56,7 @@ evaluation trigger and in the `Set Outputs` node (`YOUR_SHEET_ID`) of
 
 - Prototype for a local n8n instance. The webhooks have no authentication; do
   not expose them to the internet.
-- There are no automated tests and no CI.
-- Scores and drafts come from language models. Check every claim before you send
+- The model can misjudge a match or invent details. Check every claim before you send
   anything.
 - Your CV and the posting are sent to the model provider.
 
@@ -68,3 +71,11 @@ evaluation trigger and in the `Set Outputs` node (`YOUR_SHEET_ID`) of
 
 I use AI coding assistants to draft and revise code. I define the requirements
 and limits, and check the changes.
+
+## Tests
+
+Run `node --test` from the repository root with Node.js 22. No dependencies are required.
+
+## License
+
+[MIT](LICENSE)
