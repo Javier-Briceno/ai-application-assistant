@@ -23,7 +23,7 @@
       "name": "Haiku 4.5",
       "credentials": {
         "anthropicApi": {
-          "id": "bmJJVz53sEeLUr3G",
+          "id": "REPLACE_ME",
           "name": "Anthropic account"
         }
       }
@@ -59,7 +59,7 @@
       "name": "Fetch Config",
       "credentials": {
         "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
+          "id": "REPLACE_ME",
           "name": "Postgres account"
         }
       }
@@ -155,7 +155,7 @@
       "name": "Sonnet 4.6 (3)",
       "credentials": {
         "anthropicApi": {
-          "id": "bmJJVz53sEeLUr3G",
+          "id": "REPLACE_ME",
           "name": "Anthropic account"
         }
       }
@@ -178,7 +178,7 @@
       "name": "INSERT Job Application in DB",
       "credentials": {
         "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
+          "id": "REPLACE_ME",
           "name": "Postgres account"
         }
       },
@@ -305,7 +305,7 @@
       "name": "Sonnet 4.6 (8)",
       "credentials": {
         "anthropicApi": {
-          "id": "bmJJVz53sEeLUr3G",
+          "id": "REPLACE_ME",
           "name": "Anthropic account"
         }
       }
@@ -895,17 +895,15 @@
         "source": "googleSheets",
         "documentId": {
           "__rl": true,
-          "value": "1A-wFTV3iOwE7dN_9Vb-sSBqZXq3768hAwGopPCSzu7o",
+          "value": "YOUR_SHEET_ID",
           "mode": "list",
-          "cachedResultName": "Job Application Assistant Evaluation",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1A-wFTV3iOwE7dN_9Vb-sSBqZXq3768hAwGopPCSzu7o/edit?usp=drivesdk"
+          "cachedResultName": "Your evaluation sheet"
         },
         "sheetName": {
           "__rl": true,
           "value": "gid=0",
           "mode": "list",
-          "cachedResultName": "Sheet1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1A-wFTV3iOwE7dN_9Vb-sSBqZXq3768hAwGopPCSzu7o/edit#gid=0"
+          "cachedResultName": "Sheet1"
         }
       },
       "type": "n8n-nodes-base.evaluationTrigger",
@@ -918,8 +916,8 @@
       "name": "When fetching a dataset row",
       "credentials": {
         "googleSheetsOAuth2Api": {
-          "id": "4tw2KhFmL703RnXd",
-          "name": "javierbricenoticona Google Sheets"
+          "id": "REPLACE_ME",
+          "name": "Google Sheets account"
         }
       }
     },
@@ -975,7 +973,7 @@
       "name": "Haiku 4.5 (1)",
       "credentials": {
         "anthropicApi": {
-          "id": "bmJJVz53sEeLUr3G",
+          "id": "REPLACE_ME",
           "name": "Anthropic account"
         }
       }
@@ -1081,17 +1079,15 @@
         "source": "googleSheets",
         "documentId": {
           "__rl": true,
-          "value": "1A-wFTV3iOwE7dN_9Vb-sSBqZXq3768hAwGopPCSzu7o",
+          "value": "YOUR_SHEET_ID",
           "mode": "list",
-          "cachedResultName": "Job Application Assistant Evaluation",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1A-wFTV3iOwE7dN_9Vb-sSBqZXq3768hAwGopPCSzu7o/edit?usp=drivesdk"
+          "cachedResultName": "Your evaluation sheet"
         },
         "sheetName": {
           "__rl": true,
           "value": "gid=0",
           "mode": "list",
-          "cachedResultName": "Sheet1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1A-wFTV3iOwE7dN_9Vb-sSBqZXq3768hAwGopPCSzu7o/edit#gid=0"
+          "cachedResultName": "Sheet1"
         },
         "outputs": {
           "values": [
@@ -1140,8 +1136,8 @@
       "name": "Set Outputs",
       "credentials": {
         "googleSheetsOAuth2Api": {
-          "id": "4tw2KhFmL703RnXd",
-          "name": "javierbricenoticona Google Sheets"
+          "id": "REPLACE_ME",
+          "name": "Google Sheets account"
         }
       }
     },
@@ -1213,7 +1209,7 @@
       "name": "Haiku 4.5 (2)",
       "credentials": {
         "anthropicApi": {
-          "id": "bmJJVz53sEeLUr3G",
+          "id": "REPLACE_ME",
           "name": "Anthropic account"
         }
       }

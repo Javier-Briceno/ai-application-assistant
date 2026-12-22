@@ -298,7 +298,7 @@
       "name": "Haiku 4.5",
       "credentials": {
         "anthropicApi": {
-          "id": "bmJJVz53sEeLUr3G",
+          "id": "REPLACE_ME",
           "name": "Anthropic account"
         }
       }
@@ -326,7 +326,7 @@
       "name": "Sonnet 4.6 (1)",
       "credentials": {
         "anthropicApi": {
-          "id": "bmJJVz53sEeLUr3G",
+          "id": "REPLACE_ME",
           "name": "Anthropic account"
         }
       }
@@ -367,7 +367,7 @@
       "name": "Haiku 4.5 (1)",
       "credentials": {
         "anthropicApi": {
-          "id": "bmJJVz53sEeLUr3G",
+          "id": "REPLACE_ME",
           "name": "Anthropic account"
         }
       }

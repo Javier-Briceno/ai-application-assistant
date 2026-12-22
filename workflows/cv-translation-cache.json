@@ -46,7 +46,7 @@
       "name": "Sonnet 4.6 (4)",
       "credentials": {
         "anthropicApi": {
-          "id": "bmJJVz53sEeLUr3G",
+          "id": "REPLACE_ME",
           "name": "Anthropic account"
         }
       }
@@ -116,7 +116,7 @@
       "name": "Save translated CV",
       "credentials": {
         "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
+          "id": "REPLACE_ME",
           "name": "Postgres account"
         }
       }
@@ -185,7 +185,7 @@
       "alwaysOutputData": true,
       "credentials": {
         "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
+          "id": "REPLACE_ME",
           "name": "Postgres account"
         }
       }

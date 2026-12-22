@@ -17,7 +17,7 @@
       "name": "CREATE TABLES",
       "credentials": {
         "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
+          "id": "REPLACE_ME",
           "name": "Postgres account"
         }
       }
@@ -77,7 +77,7 @@
       "name": "UPSERT in DB (1)",
       "credentials": {
         "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
+          "id": "REPLACE_ME",
           "name": "Postgres account"
         }
       }
@@ -105,7 +105,7 @@
       "name": "Sonnet 4.6",
       "credentials": {
         "anthropicApi": {
-          "id": "bmJJVz53sEeLUr3G",
+          "id": "REPLACE_ME",
           "name": "Anthropic account"
         }
       }
@@ -133,7 +133,7 @@
       "name": "Haiku 4.5",
       "credentials": {
         "anthropicApi": {
-          "id": "bmJJVz53sEeLUr3G",
+          "id": "REPLACE_ME",
           "name": "Anthropic account"
         }
       }
@@ -225,7 +225,7 @@
       "name": "Haiku 4.5 (1)",
       "credentials": {
         "anthropicApi": {
-          "id": "bmJJVz53sEeLUr3G",
+          "id": "REPLACE_ME",
           "name": "Anthropic account"
         }
       }
@@ -276,7 +276,7 @@
       "name": "Anthropic Chat Model",
       "credentials": {
         "anthropicApi": {
-          "id": "bmJJVz53sEeLUr3G",
+          "id": "REPLACE_ME",
           "name": "Anthropic account"
         }
       }
@@ -414,7 +414,7 @@
       "name": "UPDATE Profile",
       "credentials": {
         "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
+          "id": "REPLACE_ME",
           "name": "Postgres account"
         }
       }
@@ -437,7 +437,7 @@
       "name": "CREATE Profile",
       "credentials": {
         "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
+          "id": "REPLACE_ME",
           "name": "Postgres account"
         }
       }
@@ -486,7 +486,7 @@
       "name": "UPSERT cv_text",
       "credentials": {
         "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
+          "id": "REPLACE_ME",
           "name": "Postgres account"
         }
       }
@@ -509,7 +509,7 @@
       "name": "UPSERT Market Research",
       "credentials": {
         "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
+          "id": "REPLACE_ME",
           "name": "Postgres account"
         }
       }
@@ -532,7 +532,7 @@
       "name": "UPSERT Career Target",
       "credentials": {
         "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
+          "id": "REPLACE_ME",
           "name": "Postgres account"
         }
       }
@@ -571,7 +571,7 @@
       "alwaysOutputData": true,
       "credentials": {
         "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
+          "id": "REPLACE_ME",
           "name": "Postgres account"
         }
       }
@@ -627,7 +627,7 @@
       "name": "DELETE translation cache",
       "credentials": {
         "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
+          "id": "REPLACE_ME",
           "name": "Postgres account"
         }
       }
@@ -748,7 +748,7 @@
       "name": "Fetch Full Context",
       "credentials": {
         "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
+          "id": "REPLACE_ME",
           "name": "Postgres account"
         }
       }
@@ -895,7 +895,7 @@
       "name": "UPSERT CV hash",
       "credentials": {
         "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
+          "id": "REPLACE_ME",
           "name": "Postgres account"
         }
       }
@@ -918,7 +918,7 @@
       "name": "UPSERT cv language",
       "credentials": {
         "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
+          "id": "REPLACE_ME",
           "name": "Postgres account"
         }
       }

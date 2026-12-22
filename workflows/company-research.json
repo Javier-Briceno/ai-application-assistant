@@ -24,7 +24,7 @@
       "name": "Haiku 4.5 (1)",
       "credentials": {
         "anthropicApi": {
-          "id": "bmJJVz53sEeLUr3G",
+          "id": "REPLACE_ME",
           "name": "Anthropic account"
         }
       }
@@ -114,8 +114,8 @@
       "name": "Google search",
       "credentials": {
         "serpApi": {
-          "id": "Cm2a2rFWUqO5PQjU",
-          "name": "SerpApi account"
+          "id": "REPLACE_ME",
+          "name": "SerpAPI account"
         }
       }
     },
