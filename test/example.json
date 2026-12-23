@@ -1,0 +1,20 @@
+{
+  "Start": { "role_type_scores": { "backend": 8 } },
+  "Analyzer": {
+    "output": {
+      "scoring_inputs": {
+        "core_skills_match_count": 3,
+        "secondary_tools_match_count": 2,
+        "skill_gaps_classification": "nice_to_have",
+        "muss_kriterien_met": 3,
+        "muss_kriterien_total": 5,
+        "format_match": "full",
+        "role_type_category": "backend",
+        "location_classification": "onsite_commutable_90",
+        "strategic_brand": false,
+        "strategic_ai": true,
+        "strategic_gaps_exposure": false
+      }
+    }
+  }
+}

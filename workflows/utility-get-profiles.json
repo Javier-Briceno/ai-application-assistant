@@ -33,7 +33,7 @@
       "name": "Get Profiles",
       "credentials": {
         "postgres": {
-          "id": "FXEG0dQzOuAcjlhc",
+          "id": "REPLACE_ME",
           "name": "Postgres account"
         }
       }
