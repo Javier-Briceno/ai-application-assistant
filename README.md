@@ -54,6 +54,9 @@ evaluation trigger and in the `Set Outputs` node (`YOUR_SHEET_ID`) of
 
 ## Limits
 
+- This version was never run from start to finish. The seven files import into
+  n8n 2.4.7 and the tests run the scoring code. The model calls, the company
+  search and the database steps were not run.
 - Prototype for a local n8n instance. The webhooks have no authentication; do
   not expose them to the internet.
 - The model can misjudge a match or invent details. Check every claim before you send
