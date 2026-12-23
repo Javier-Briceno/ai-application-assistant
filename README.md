@@ -1,11 +1,11 @@
 # Job Application Assistant
 
-A job posting takes time to compare with your own profile and to answer. This
-prototype scores a pasted posting from 0 to 100 against a stored candidate
-profile. For `pass` and `caution` it drafts a tailored CV and an `Anschreiben`
-(German cover letter). For `fail` it returns a gap analysis.
+Compares a job posting with your stored profile and scores the match from 0 to
+100. If the result is `pass` or `caution`, it drafts a tailored CV and a German
+cover letter. If it is `fail`, it explains what is missing.
 
-It is built from seven n8n workflows, PostgreSQL and Claude models.
+This is a local prototype built with seven n8n workflows, PostgreSQL and Claude
+models.
 
 ```mermaid
 flowchart LR
@@ -69,8 +69,7 @@ evaluation trigger and in the `Set Outputs` node (`YOUR_SHEET_ID`) of
 
 ## Use of AI
 
-I use AI coding assistants to draft and revise code. I define the requirements
-and limits, and check the changes.
+I use AI coding assistants to write and revise the code.
 
 ## Tests
 
